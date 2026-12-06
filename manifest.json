@@ -1,0 +1,27 @@
+{
+  "slug": "tiktok-shop-margin-optimizer",
+  "name": "TikTok Shop Margin Optimizer",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • Margin Management",
+  "pitch_summary": "Optimize your TikTok Shop margins by 15% through automated commission calculations and shipping subsidy adjustments, ensuring maximum profitability with real-time API insights.",
+  "price_display": "$149/mo",
+  "actions": [
+    "calculate_creator_commission",
+    "optimize_shipping_subsidy",
+    "analyze_live_commerce_conversion"
+  ],
+  "sample_payload": {
+    "order_value": 150.0,
+    "shipping_cost": 10.0,
+    "creator_percentage": 20,
+    "live_conversion_rate": 1.2,
+    "subsidy_amount": 5.0,
+    "currency": "USD"
+  },
+  "scopes": [
+    "shop.read",
+    "business.analytics",
+    "orders.read"
+  ],
+  "payment_url": "https://buy.stripe.com/5kQ8wR7c58Ge7Kc8ob9N01l"
+}
